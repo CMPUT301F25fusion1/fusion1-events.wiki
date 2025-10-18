@@ -7,7 +7,7 @@
 | **Responsibility** | **Collaborators** |
 | To be able to use the app and its features according to their roles | UserRoles |
 | To link to a user profile for each user | Device |
-| *(same as above)* | UserProfile |
+| | UserProfile |
 
 <br>
 
@@ -147,4 +147,74 @@
 
 <br>
 
-# Entrant Specific CRCs
+# Entrant User Specific CRCs
+
+<br> 
+
+| **EntrantUser** |  |
+|----------|--|
+| **Responsibility** | **Collaborators** |
+| To represent an AppUser with a Entrant User Role | UserRole |
+| To view events posted in the app | Event |
+| To enter the waiting list for an interested event | WaitingList |
+| To be pooled in the lottery for the final participant list | LotteryConductor |
+| To scan a QR code to view the event | QRcodeScanner |
+| To receive notifications as per their preference | Notification |
+| To cancel a registration to be removed from the final list | FinalParticipantList |
+| To view the history of all registered events (participated or not) | EntrantUser_History |
+|  | EntrantUser_EventViewer |
+
+<br>
+
+| **EntrantUser_EventViewer** |  |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To represent an event to an entrant user with required information | EntrantUser |
+| To let the entrant user register to a waiting list of the event | WaitingList |
+| To let the entrant user cancel their registration from the waiting list or final participant list | FinalParticipantList |
+| To add the event to the entrant user history if registered for the waiting list | UserHistory |
+
+<br>
+
+| **Notification** |  |
+|------------------|--|
+| **Responsibility** | **Collaborators** |
+| To notify the user about their pool result | EntrantUser |
+|  | Organizer |
+|  | WaitingList |
+|  | Event |
+|  | NotificationManager |
+
+<br>
+
+| **NotificationManager** |  |
+|-------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To handle the notifications management and send them to users | Event |
+|  | EntrantUser |
+|  | Notification |
+|  | WaitingList |
+|  | FinalParticipantList |
+
+<br>
+
+| **NotificationLog** |  |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To store all notifications sent by an organizer | Organizer |
+|  | Notification |
+|  | EntrantUser |
+
+<br>
+
+| **QRcodeScanner** |  |
+|-------------------|--|
+| **Responsibility** | **Collaborators** |
+| To scan a QR code and show the event linked to it to the user | User |
+|  | QRcode |
+|  | Event |
+
+<br>
+
+# Organizer Specific CRCs
+
