@@ -218,3 +218,74 @@
 
 # Organizer Specific CRCs
 
+<br>
+
+| **Organizer** |  |
+|---------------|--|
+| **Responsibility** | **Collaborators** |
+| To represent an AppUser with Organizer Role | UserRole |
+| To post an event with the required details | Event |
+| To view and manage the waiting list for an event | WaitingList |
+| To view and manage the final participant list for an event | FinalParticipantList |
+| To view all the events the organizer has posted | OrganizerHistory |
+| To create a QR code for their event to post it | QRcodeCreator |
+|  | QRcode |
+|  | OrganizerEventViewer |
+
+<br>
+
+| **OrganizerEventManagerView** |  |
+|------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| For the organizer to view, post, and manage the event | Event |
+
+<br>
+
+| **Organizer_FinalParticipantList_ManagerView** |  |
+|-----------------------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| For the organizer to view and manage the final participant list. | Event |
+| To cancelling a user who has not confirmed their participation  | WaitingList |
+| | FinalParticipantList|
+
+<br>
+
+| **OrganizerHistory** |  |
+|----------------------|--|
+| **Responsibility** | **Collaborators** |
+| For the organizer to view all the events they have posted | Event |
+
+<br>
+
+# Admin Specific CRCs
+
+<br>
+
+| **Admin** |  |
+|-----------|--|
+| **Responsibility** | **Collaborators** |
+| To represent an AppUser with Admin Role | UserRole |
+| To be able to view and remove events | AdminEvent_ViewerManager |
+| To be able to view or remove user profiles | AdminUserProfile_ViewerManager |
+| To be able to view the notification log | AdminNotificationLog_Viewer |
+
+<br>
+
+| **AdminEvent_ViewerManager** |  |
+|-----------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To allow the admin to view and remove any event | EventList |
+
+<br>
+
+| **AdminUserProfile_ViewerManager** |  |
+|-----------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To allow the admin to view and remove users or user profiles | UserProfileList |
+
+<br>
+
+| **AdminNotificationLog_Viewer** |  |
+|-------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To allow the admin to view any notifications sent by any organizer to any user | NotificationLog |
