@@ -1,18 +1,18 @@
-![Entrant](https://github.com/user-attachments/assets/6a7e47b5-ec89-4a11-919b-abd56af26835)
 
-![Entrant](https://github.com/user-attachments/assets/16f0471f-3435-4ef2-8e64-ece8daece137)
+![Admin Storyboard](https://github.com/user-attachments/assets/2671f9b7-439a-4fe2-be76-789ab06c5797)
 
-![Admin](https://github.com/user-attachments/assets/5e46c0eb-61c5-44da-a3c7-2f9e8bec3607)
+![Admin UI](https://github.com/user-attachments/assets/238d9977-2531-4025-ad0e-c4447586c574)
 
-![Admin](https://github.com/user-attachments/assets/9eac5337-3481-41d4-90b0-33346815b980)
+![Entrant Storyboard](https://github.com/user-attachments/assets/2a885c45-da0a-4322-9382-90c1ae9633f4)
 
-![Entrant](https://github.com/user-attachments/assets/997d638c-28b4-440a-89c4-747203de3e8c)
+![Entrant UI](https://github.com/user-attachments/assets/0f6791b6-0399-4fce-aa80-9e54d7f348d4)
 
-![Entrant](https://github.com/user-attachments/assets/c2a0766a-b5fa-4e9c-ba92-a4c0e73f0d80)
+![Organizer Story](https://github.com/user-attachments/assets/0529fa58-0992-4f99-9bc9-2433843747b0)
 
-![Main Profile Page](https://github.com/user-attachments/assets/2671f9b7-439a-4fe2-be76-789ab06c5797)
+![Organizer UI](https://github.com/user-attachments/assets/4ab7cbcb-82a6-4a83-87dd-0c829ae6d002)
 
-![Main Profile Page](https://github.com/user-attachments/assets/d7c48951-b40c-4de7-9cae-589f7f77e477)
+![Main Sign up Page](https://github.com/user-attachments/assets/acf8d9d0-ab5d-426d-ac69-c7ec4b0c4488)
+
 
 
 
