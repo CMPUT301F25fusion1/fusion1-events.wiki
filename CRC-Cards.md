@@ -141,6 +141,37 @@
 
 <br>
 
+| **EventDetailActivity** | |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To display event details: title, description, date, signups | Event |
+| To handle joining the waiting list for an event | Event, Entrant, Firebase Firestore |
+| To handle leaving the waiting list for an event | Event, Entrant, Firebase Firestore |
+| To navigate back to home or your events | EntrantHomeActivity, YourEventsActivity |
+| To display current user info in the context of the event | Entrant |
+
+<br>
+
+| **YourEventsActivity** | |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To retrieve the entrant user’s events from Firestore | Entrant, Event |
+| To display entrant’s joined or waiting list events in RecyclerView | EventAdapter |
+| To allow navigation back to home screen | EntrantHomeActivity |
+| To update the UI when event list changes | EventAdapter |
+
+<br>
+
+| **EventAdapter** | |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| Bind event data to card views for entrant | Event, Entrant |
+| To handle click events on event cards to open details | EventDetailActivity, Entrant |
+| To provide the number of events to RecyclerView | Event |
+| Support data updates in the event list | Event, Entrant |
+
+<br>
+
 | **Notification** |  |
 |------------------|--|
 | **Responsibility** | **Collaborators** |
