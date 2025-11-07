@@ -12,3 +12,8 @@
 
 ![Main Profile Page](https://github.com/user-attachments/assets/2671f9b7-439a-4fe2-be76-789ab06c5797)
 
+![Main Profile Page]("https://github.com/user-attachments/assets/d7c48951-b40c-4de7-9cae-589f7f77e477")
+
+
+
+
