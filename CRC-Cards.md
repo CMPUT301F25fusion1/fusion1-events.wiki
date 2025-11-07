@@ -2,47 +2,35 @@
 
 <br>
 
-| **AppUser** |  |
+| **Profile** |  |
 |------------|--|
 | **Responsibility** | **Collaborators** |
 | To be able to use the app and its features according to their roles | UserRoles |
-| To link to a user profile for each user | Device, UserProfile |
-
-<br>
-
-| **UserProfile** |  |
-|------------------|--|
-| **Responsibility** | **Collaborators** |
-| To store information of the AppUser like: name, email, contact, etc | AppUser |
+| To link to a user profile for each user | Device|
+| To store information of the AppUser like: name, email, contact, etc |  |
 | To present this information in the waiting list | WaitingList |
 | To present this information of the organizer in the events | Event |
+| To store all the Users and their Profiles |  |
 
 <br>
 
-| **UserProfileList** |  |
-|---------------------|--|
-| **Responsibility** | **Collaborators** |
-| To store all the Users and their Profiles | AppUser, UserProfile |
-
-<br>
-
-| **UserRole** |  |
+| **role** |  |
 |--------------|--|
 | **Responsibility** | **Collaborators** |
-| To know what the role of the user is, To differentiate UI/Features according to their role  | EntrantUser, Organizer,  Admin |
+| To know what the role of the user is, To differentiate UI/Features according to their role  | Entrant, Organizer,  Admin |
 
 <br>
 
-| **Device** |  |
+| **Device_Id** |  |
 |------------|--|
 | **Responsibility** | **Collaborators** |
 | To be recognized and represented as users | UserRoles |
-| To represent what the role of the user using that device is | DeviceRecognizer |
+| To represent what the role of the user using that device is |  |
 | To provide geolocation of the device if the user has joined the waiting list for verification | GeolocationVerifier |
 
 <br>
 
-| **DeviceRecognizer** |  |
+| **LoadScreenActivity** |  |
 |-----------------------|--|
 | **Responsibility** | **Collaborators** |
 | To recognize the device, the user using it, and their role to set up the UI accordingly | AppUser, UserRole, Device |
@@ -56,28 +44,21 @@
 
 <br>
 
-| **Event** |  |
+| **Events** |  |
 |-----------|--|
 | **Responsibility** | **Collaborators** |
 | Represents the event organizer has posted along with all the required information | Organizer |
-| Represents the event to a entrant user and lets them join the waiting list if interested | EntrantUser,  WaitingList |
+| Represents the event to a entrant user and lets them join the waiting list if interested | Entrant,  WaitingList |
 | Links to the QR code | QRcode |
-| Presents the Poester Image of the event | PosterImage |
-
- 
-<br>
-
-| **EventList** |  |
-|---------------|--|
-| **Responsibility** | **Collaborators** |
-| To store all the events posted | Event |
+| Presents the Poester Image of the event | imageUrl |
+| To store all the events posted | |
 
 <br>
 
-| **WaitingList** |  |
+| **waitingList** |  |
 |------------------|--|
 | **Responsibility** | **Collaborators** |
-| To store a list of all interested entrant users for an event | EntrantUser |
+| To store a list of all interested entrant users for an event | Entrant |
 | To provide a sample to select entrant users from for the lottery | LotteryConductor |
 | To let the organizer view and manage users interested in their event | Organizer, Event |
 | To let organizer see the location of the EntrantUser in the lottery | GeolocationVerifier |
@@ -116,14 +97,14 @@
 
 <br>
 
-| **PosterImage** |  |
+| **ImageUrl** |  |
 |------------------|--|
 | **Responsibility** | **Collaborators** |
 | To provide visual representation for the event in the form of a poster | Event |
 
 <br>
 
-| **PosterImageList** |  |
+| **Images** |  |
 |---------------------|--|
 | **Responsibility** | **Collaborators** |
 | To store and manage all poster images associated with events | PosterImage |
@@ -135,28 +116,28 @@
 
 <br> 
 
-| **EntrantUser** |  |
+| **Entrant** |  |
 |----------|--|
 | **Responsibility** | **Collaborators** |
-| To represent an AppUser with a Entrant User Role | UserRole |
-| To view events posted in the app | Event,  EntrantUser_EventViewer  |
-| To enter the waiting list for an interested event | WaitingList |
+| To represent an AppUser with a Entrant User Role | role |
+| To view events posted in the app | Event,  EntrantHomeActivity  |
+| To enter the waiting list for an interested event | waitingList |
 | To be pooled in the lottery for the final participant list | LotteryConductor |
 | To scan a QR code to view the event | QRcodeScanner |
 | To receive notifications as per their preference | Notification |
 | To cancel a registration to be removed from the final list | FinalParticipantList |
-| To view the history of all registered events (participated or not) | EntrantUser_History |
+| To view the history of all registered events (participated or not) | YourEventsActivity |
 
 
 <br>
 
-| **EntrantUser_EventViewer** |  |
+| **EntrantHomeActivity** |  |
 |---------------------|--|
 | **Responsibility** | **Collaborators** |
-| To represent an event to an entrant user with required information | EntrantUser |
-| To let the entrant user register to a waiting list of the event | WaitingList |
+| To represent an event to an entrant user with required information | Entrant |
+| To let the entrant user register to a waiting list of the event | waitingList |
 | To let the entrant user cancel their registration from the waiting list or final participant list | FinalParticipantList |
-| To add the event to the entrant user history if registered for the waiting list | UserHistory |
+| To add the event to the entrant user history if registered for the waiting list | YourEventsActivity |
 
 <br>
 
@@ -206,18 +187,18 @@
 
 <br>
 
-| **OrganizerEventManagerView** |  |
+| **OrganizerHomeActivity** |  |
 |------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| For the organizer to view, post, and manage the event | Event |
+| For the organizer to view, post, and manage the event | Events |
 
 <br>
 
 | **Organizer_FinalParticipantList_ManagerView** |  |
 |-----------------------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| For the organizer to view and manage the final participant list. | Event |
-| To cancelling a user who has not confirmed their participation  | WaitingList, FinalParticipantList |
+| For the organizer to view and manage the final participant list. | Events |
+| To cancelling a user who has not confirmed their participation  | waitingList, FinalParticipantList |
 
 <br>
 
@@ -242,17 +223,32 @@
 
 <br>
 
-| **AdminEvent_ViewerManager** |  |
+| **AdminHomeActivity** |  |
 |-----------------------------|--|
 | **Responsibility** | **Collaborators** |
 | To allow the admin to view and remove any event | EventList |
 
 <br>
 
-| **AdminUserProfile_ViewerManager** |  |
+| **AdminBrowseProfilesActivity** |  |
 |-----------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| To allow the admin to view and remove users or user profiles | UserProfileList |
+| To allow the admin to view and remove users or user profiles | Profile |
+
+<br>
+
+
+| **AdminBrowseImagesActivity** |  |
+|-----------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To allow the admin to view and remove images posted in the app. | Images |
+
+<br>
+
+| **AdminBrowseEventsActivity** |  |
+|-----------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To allow the admin to view and remove events posted in the app. | Images |
 
 <br>
 
