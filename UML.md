@@ -8,4 +8,4 @@
 <img width="4300" height="750" alt="Organizer UML class" src="https://github.com/user-attachments/assets/f0356333-a3fb-45b1-a41e-64cf47fabbb8" />
 
 # Admin User Functionality UML
-<img width="4880" height="800" alt="Admin UML class" src="https://github.com/user-attachments/assets/84c73dbe-0051-4f4c-83f3-ecee1be9b9b7" />
+<img width="4880" height="750" alt="Admin UML class" src="https://github.com/user-attachments/assets/84c73dbe-0051-4f4c-83f3-ecee1be9b9b7" />
