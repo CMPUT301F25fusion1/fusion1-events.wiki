@@ -136,8 +136,9 @@
 | **Responsibility** | **Collaborators** |
 | To represent an event to an entrant user with required information | Entrant |
 | To let the entrant user register to a waiting list of the event | waitingList |
+| To let the entrant accept or decline an invitation to an event | invitedList |
 | To let the entrant user cancel their registration from the waiting list or final participant list | FinalParticipantList |
-| To add the event to the entrant user history if registered for the waiting list | YourEventsActivity |
+| To add the event to the entrant user history if registered for the waiting list | YourEventsActivity, YourPastEventsActivity |
 
 <br>
 
@@ -147,7 +148,7 @@
 | To display event details: title, description, date, signups | Event |
 | To handle joining the waiting list for an event | Event, Entrant, Firebase Firestore |
 | To handle leaving the waiting list for an event | Event, Entrant, Firebase Firestore |
-| To navigate back to home or your events | EntrantHomeActivity, YourEventsActivity |
+| To navigate back to home or your events | EntrantHomeActivity, YourEventsActivity, YourPastEventsActivity |
 | To display current user info in the context of the event | Entrant |
 
 <br>
@@ -178,6 +179,7 @@
 | Bind event data to card views for entrant | Event, Entrant |
 | To handle click events on event cards to open details | EventDetailActivity, Entrant |
 | To provide the number of events to RecyclerView | Event |
+| To update events RecyclerView by selected filters | Event |
 | Support data updates in the event list | Event, Entrant |
 
 <br>
