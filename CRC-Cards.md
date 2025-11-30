@@ -157,7 +157,17 @@
 | **Responsibility** | **Collaborators** |
 | To retrieve the entrant user’s events from Firestore | Entrant, Event |
 | To display entrant’s joined or waiting list events in RecyclerView | EventAdapter |
-| To allow navigation back to home screen | EntrantHomeActivity |
+| To allow navigation to past events and back to home screen | EntrantHomeActivity |
+| To update the UI when event list changes | EventAdapter |
+
+<br>
+
+| **YourPastEventsActivity** | |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To retrieve the entrant user’s events from Firestore | Entrant, Event |
+| To display entrant’s events after the event date in RecyclerView | EventAdapter |
+| To allow navigation to current events and back to home screen | EntrantHomeActivity |
 | To update the UI when event list changes | EventAdapter |
 
 <br>
