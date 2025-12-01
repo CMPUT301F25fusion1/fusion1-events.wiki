@@ -1,7 +1,7 @@
 
-![Admin Storyboard](https://github.com/user-attachments/assets/170d5484-a14c-42bd-b263-25ef3e28138f)
+![Admin Storyboard](https://github.com/user-attachments/assets/ee5d5a32-b05a-40eb-b1b2-82bb4c78fede)
 
-![Admin UI](https://github.com/user-attachments/assets/238d9977-2531-4025-ad0e-c4447586c574)
+![Admin UI](https://github.com/user-attachments/assets/e9d32239-14d0-48c8-8794-67df8e564646)
 
 ![Entrant Storyboard](https://github.com/user-attachments/assets/70a8e3f0-658f-48cd-8aaf-013bd8a8430a)
 
