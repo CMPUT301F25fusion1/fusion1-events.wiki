@@ -9,4 +9,4 @@
 ![Organizer UML](https://github.com/user-attachments/assets/f0356333-a3fb-45b1-a41e-64cf47fabbb8)
 
 # Admin User Functionality UML
-![Admin UML](https://github.com/user-attachments/assets/84c73dbe-0051-4f4c-83f3-ecee1be9b9b7)
+![Admin UML](https://github.com/user-attachments/assets/4636278f-4707-4bbe-868e-191053fe945f)
