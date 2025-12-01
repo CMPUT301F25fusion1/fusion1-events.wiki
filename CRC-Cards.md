@@ -126,7 +126,7 @@
 | To scan a QR code to view the event | QRcodeScanner |
 | To receive notifications as per their preference | Notification |
 | To cancel a registration to be removed from the final list | FinalParticipantList |
-| To view the history of all registered events (participated or not) | YourEventsActivity |
+| To view the history of all registered events (participated or not) | YourEventsActivity, YourPastEventsActivity |
 
 
 <br>
