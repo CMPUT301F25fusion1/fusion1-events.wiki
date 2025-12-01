@@ -1,6 +1,6 @@
 
 # Sign-up Functionality UML
-![Sign-up UML](https://github.com/user-attachments/assets/d2913c2b-8ab0-489c-97bf-527f665f5469)
+![Sign-up UML](https://github.com/user-attachments/assets/159ae208-5f0f-46ea-af6c-1cc3be58f0f3)
 
 # Entrant User Functionality UML
 ![Entrant UML](https://github.com/user-attachments/assets/2f5f050a-4617-46a2-86ba-2d3daff10027)
