@@ -44,6 +44,6 @@ Prajin: Worked on US 02.05.01 and US 02.07.02. <br>
 Romeo: Worked on US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. And US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. <br>
 
 # Week 10
-Harshita: Worked on US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. Wrote test cases, updated figma and UML, javadocs. <br>
+Harshita: Worked on US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. Wrote test cases, updated figma and UML, javadocs and updated organizer CRC cards. <br>
 Prajin: Worked on US 02.07.01, UML, Javadocs and wrote tests. <br>
 Romeo: Worked on US 01.01.04 As an entrant, I want to filter events based on my interests and availability. Added test cases and javadoc comments, and Entrant CRC cards. <br>
