@@ -231,31 +231,67 @@
 
 <br>
 
-| **OrganizerHomeActivity** |  |
+| **EventCreatedDialogFragment** |  |
 |------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| For the organizer to view, post, and manage the event | Events |
-| Display all events created by the organizer | EventsModel, EventsAdapter |
-| Add new events | AddEventFragment, EventsModel |
-| Edit existing events | EditEventFragment |
-| Delete events	| FirebaseFirestore, Cloudinary |
-| Open detailed event management (created dialog) | EventCreatedDialogFragment |
-| Manage organizer profile navigation | ProfileViewActivity |
+| Display full event details after creation or when viewed | EventsModel |
+| Generate a QR code for the event| |
+| Display invited list, waiting list, cancelled list | UsersAdapter |
+| Open CancelledEntrantsDialogFragment | CancelledEntrantsDialogFragment |
+| Open FinalEntrantsDialogFragment | FinalEntrantsDialogFragment |
+| Open WaitingEntrantsDialogFragment | WaitingEntrantsDialogFragment |
+| Load and update geolocationRequired flag | FirebaseFirestore |
 
 <br>
 
-| **Organizer_FinalParticipantList_ManagerView** |  |
+| **CancelledEntrantsDialogFragment** |  |
 |-----------------------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| For the organizer to view and manage the final participant list. | Events |
-| To cancelling a user who has not confirmed their participation  | waitingList, FinalParticipantList |
+| Display list of cancelled entrants | UsersAdapter |
+| Fetch entrant names from Firestore (via UsersAdapter)  | FirebaseFirestore |
+| Read event ID for context  | EventsModel |
 
 <br>
 
-| **OrganizerHistory** |  |
-|----------------------|--|
+| **WaitingEntrantsDialogFragment** |  |
+|-----------------------------------------------|--|
 | **Responsibility** | **Collaborators** |
-| For the organizer to view all the events they have posted | Event |
+| Display waiting list for an event | UsersAdapter |
+| Allow organizer to view entrants waiting for selection  | EventsModel |
+
+<br>
+
+| **FinalEntrantsDialogFragment** |  |
+|-----------------------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| Display confirmed entrants | UsersAdapter |
+| Export final list as CSV  | FirebaseFirestore |
+| Query entrant profile for each user | Profile |
+| Open system share sheet | Android Intent |
+
+<br>
+
+| **UsersAdapter** |  |
+|-----------------------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| Bind entrant names and data into RecyclerView | FirebaseFirestore |
+| Show / hide cancel button  | OrganizerHomeActivity |
+| Handle cancellation logic through Firestore transactions | FirebaseFirestore, Events collection |
+| Move entrant from invited → cancelled | EventsModel |
+| Trigger notifications for cancelled users  | NotificationHelperClass |
+| Run draw after cancellation | DrawHelper |
+| Manage dynamic removal of users from UI | RecyclerView |
+
+<br>
+
+| **EventsModel** |  |
+|-----------------------------------------------|--|
+| **Responsibility** | **Collaborators** |
+| Store all event metadata | FirebaseFirestore |
+| Store and manage lists: waiting, invited, cancelled, confirmed | UsersAdapter |
+| Provide helper methods to modify waiting list	| OrganizerHomeActivity |
+| Provide geolocationRequired flag | EventCreatedDialogFragment |
+| Model object for adapters & fragments | EventsAdapter, EventCreatedDialogFragment |
 
 <br>
 
