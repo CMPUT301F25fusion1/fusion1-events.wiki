@@ -9,7 +9,7 @@
 
 ![Organizer Story](https://github.com/user-attachments/assets/0529fa58-0992-4f99-9bc9-2433843747b0)
 
-![Organizer UI](https://github.com/user-attachments/assets/4ab7cbcb-82a6-4a83-87dd-0c829ae6d002)
+![Organizer UI](https://github.com/user-attachments/assets/44c858f9-0422-4f46-bcc3-dc28c6609bd6)
 
 ![Main Sign up Page](https://github.com/user-attachments/assets/acf8d9d0-ab5d-426d-ac69-c7ec4b0c4488)
 
