@@ -5,7 +5,7 @@ Harshita: Adding GitHub username to doc/team.txt.
 Harshita: Worked on User Interface Mockups and Storyboard Sequences.
 
 # Week 3
-Harshita: Harshita: Worked on User Interface Mockups and Storyboard Sequences.
+Harshita: Worked on User Interface Mockups and Storyboard Sequences.
 
 # Week 4
 Harshita: Worked on User Interface Mockups and Storyboard Sequences.
