@@ -65,18 +65,26 @@
 
 <br>
 
-| **FinalParticipantList** |  |
+| **Invited** |  |
 |--------------------------|--|
 | **Responsibility** | **Collaborators** |
 | To store all the entrant users who are participating in the event, selected through the lottery | EntrantUser,  LotteryConductor |
 | View and manage which of the entrant users selected from the pool are participating | Organizer |
 | To let the Organizer manually remove a entrant user from the list | Event |
 | To remove entrant users from the list if they cancel participation and activate the lottery again for remaining seats | WaitingList |
-
-
+<br>
+| **Accepted** |  |
+|--------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To store all the entrant users who accepted the invitation| Invited, Entrant |
+<br>
+| **Canceled** |  |
+|--------------------------|--|
+| **Responsibility** | **Collaborators** |
+| To store all the entrant users whose invitation were canceled| Invited, Organizer, Entrant |
 <br>
 
-| **LotteryConductor** |  |
+| **EntrantSampler** |  |
 |----------------------|--|
 | **Responsibility** | **Collaborators** |
 | Conducts a lottery on the waiting list to select the final participant list | WaitingList, FinalParticipantList, Event |
@@ -86,14 +94,7 @@
 | **QRcode** |  |
 |------------|--|
 | **Responsibility** | **Collaborators** |
-| To represent and link an event in a QR form that a entrant user can scan to view the event | EntrantUser, Organizer, Event |
-
-<br>
-
-| **QRcodeCreator** |  |
-|-------------------|--|
-| **Responsibility** | **Collaborators** |
-| To create a unique QR code for each event for the organizer to publish | QRcode, Organizer, Event |
+| To represent and link an event in a QR form that a entrant user can scan to view the event | Entrant, Organizer, Event |
 
 <br>
 
@@ -187,21 +188,29 @@
 | **Notification** |  |
 |------------------|--|
 | **Responsibility** | **Collaborators** |
-| To notify the user about their pool result | EntrantUser, Organizer, WaitingList, Event, NotificationManager |
+| To notify the user about their status in draw of a event | Entrant, Organizer, WaitingList, Event, NotificationHelperClass |
+| To store all notifications sent by an organizer | Organizer, Notification, EntrantUser |
+
 
 <br>
 
-| **NotificationManager** |  |
+| **NotificationHelperClass** |  |
 |-------------------------|--|
 | **Responsibility** | **Collaborators** |
-| To handle the notifications management and send them to users | Event, EntrantUser, Notification, WaitingList, FinalParticipantList |
+| To handle the notifications, send them to users | Event, Entrant, Notification, WaitingList, Invited, Canceled |
 
 <br>
 
-| **NotificationLog** |  |
+| **NotificationsActivity** |  |
 |---------------------|--|
 | **Responsibility** | **Collaborators** |
-| To store all notifications sent by an organizer | Organizer, Notification, EntrantUser |
+| To let an entrant view all notifications received by them |  Notification, Entrant |
+
+<br>
+| **AdminBrowseNotificationsActivity** |  |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To let an admin view all notifications in the system and manage them |  Notification, Admin |
 
 <br>
 
