@@ -219,13 +219,14 @@
 | **Organizer** |  |
 |---------------|--|
 | **Responsibility** | **Collaborators** |
-| To represent an AppUser with Organizer Role | UserRole |
-| To post an event with the required details | Event |
-| To view an event they posted with the available feature according to their role | OrganizerEventViewer |
-| To view and manage the waiting list for an event | WaitingList |
-| To view and manage the final participant list for an event | FinalParticipantList |
-| To view all the events the organizer has posted | OrganizerHistory |
-| To create a QR code for their event to post it | QRcodeCreator, QRcode |
+| To represent an AppUser with Organizer Role | UserRole, Profile |
+| To post an event with the required details | EventsModel, OrganizerHomeActivity |
+| To edit existing events | EventsModel |
+| To delete events they own | EventsModel |
+| To view full event details including lists | EventCreatedDialogFragment |
+| To view all events they have posted | OrganizerHomeActivity |
+| To manage invited, waiting, cancelled, confirmed entrant lists | UsersAdapter, EventsModel |
+| To create a QR code for their event to post it | QRcodeCreator, EventCreatedDialogFragment |
 
 
 <br>
@@ -234,6 +235,12 @@
 |------------------------------|--|
 | **Responsibility** | **Collaborators** |
 | For the organizer to view, post, and manage the event | Events |
+| Display all events created by the organizer | EventsModel, EventsAdapter |
+| Add new events | AddEventFragment, EventsModel |
+| Edit existing events | EditEventFragment |
+| Delete events	| FirebaseFirestore, Cloudinary |
+| Open detailed event management (created dialog) | EventCreatedDialogFragment |
+| Manage organizer profile navigation | ProfileViewActivity |
 
 <br>
 
