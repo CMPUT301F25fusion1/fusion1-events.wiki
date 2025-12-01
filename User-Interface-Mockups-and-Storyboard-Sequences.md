@@ -3,9 +3,9 @@
 
 ![Admin UI](https://github.com/user-attachments/assets/238d9977-2531-4025-ad0e-c4447586c574)
 
-![Entrant Storyboard](https://github.com/user-attachments/assets/2a885c45-da0a-4322-9382-90c1ae9633f4)
+![Entrant Storyboard](https://github.com/user-attachments/assets/70a8e3f0-658f-48cd-8aaf-013bd8a8430a)
 
-![Entrant UI](https://github.com/user-attachments/assets/0f6791b6-0399-4fce-aa80-9e54d7f348d4)
+![Entrant UI](https://github.com/user-attachments/assets/3468ed00-ff68-42a2-a815-9c81def62615)
 
 ![Organizer Story](https://github.com/user-attachments/assets/0529fa58-0992-4f99-9bc9-2433843747b0)
 
