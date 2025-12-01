@@ -74,6 +74,7 @@
 | To remove entrant users from the list if they cancel participation and activate the lottery again for remaining seats | WaitingList |
 
 <br>
+
 | **Accepted** |  |
 |--------------------------|--|
 | **Responsibility** | **Collaborators** |
@@ -209,12 +210,6 @@
 |---------------------|--|
 | **Responsibility** | **Collaborators** |
 | To let an entrant view all notifications received by them |  Notification, Entrant |
-
-<br>
-| **AdminBrowseNotificationsActivity** |  |
-|---------------------|--|
-| **Responsibility** | **Collaborators** |
-| To let an admin view all notifications in the system and manage them |  Notification, Admin |
 
 <br>
 
