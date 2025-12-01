@@ -1,5 +1,5 @@
 
-![Admin Storyboard](https://github.com/user-attachments/assets/8e7ad546-489e-4dd3-a896-1bdd40e1b301)
+![Admin Storyboard](https://github.com/user-attachments/assets/8af37613-6ca2-4ae3-81f4-d9cb3edb63cc)
 
 ![Admin UI](https://github.com/user-attachments/assets/763023c9-cef9-4915-aee7-207e695f9ded)
 
