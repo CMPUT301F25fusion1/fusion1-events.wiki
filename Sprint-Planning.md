@@ -31,7 +31,7 @@ Romeo: Worked on US 01.01.01, US 01.01.02, US 01.02.03, and US 01.05.04. <br>
 # Week 7
 Harshita: Made test cases, wrote comments, etc. <br>
 Prajin: Worked on Admin and Entrant Uml; Wrote Tests and Javadocs <br>
-Romeo: Worked on Entrant UML, made test cases and javadoc comments. <br>
+Romeo: Worked on Entrant UML, Entrant CRC cards, and made test cases and javadoc comments. <br>
 
 # Week 8
 Harshita: Worked on US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. <br>
@@ -46,4 +46,4 @@ Romeo: Worked on US 01.05.02 As an entrant I want to be able to accept the invit
 # Week 10
 Harshita: Worked on US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. Wrote test cases, updated figma and UML, javadocs. <br>
 Prajin: Worked on US 02.07.01, UML, Javadocs and wrote tests. <br>
-Romeo: Worked on US 01.01.04 As an entrant, I want to filter events based on my interests and availability. Added test cases and javadoc comments. <br>
+Romeo: Worked on US 01.01.04 As an entrant, I want to filter events based on my interests and availability. Added test cases and javadoc comments, and Entrant CRC cards. <br>
