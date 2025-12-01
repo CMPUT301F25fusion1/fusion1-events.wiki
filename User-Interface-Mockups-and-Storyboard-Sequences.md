@@ -1,10 +1,7 @@
 
 ![Admin Storyboard](https://github.com/user-attachments/assets/8e7ad546-489e-4dd3-a896-1bdd40e1b301)
 
-
-
-
-![Admin UI](https://github.com/user-attachments/assets/e9d32239-14d0-48c8-8794-67df8e564646)
+![Admin UI](https://github.com/user-attachments/assets/763023c9-cef9-4915-aee7-207e695f9ded)
 
 ![Entrant Storyboard](https://github.com/user-attachments/assets/70a8e3f0-658f-48cd-8aaf-013bd8a8430a)
 
