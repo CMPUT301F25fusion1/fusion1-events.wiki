@@ -72,16 +72,20 @@
 | View and manage which of the entrant users selected from the pool are participating | Organizer |
 | To let the Organizer manually remove a entrant user from the list | Event |
 | To remove entrant users from the list if they cancel participation and activate the lottery again for remaining seats | WaitingList |
+
 <br>
 | **Accepted** |  |
 |--------------------------|--|
 | **Responsibility** | **Collaborators** |
-| To store all the entrant users who accepted the invitation| Invited, Entrant |
+| To store all the entrant users who accepted the invitation | Invited, Entrant |
+
 <br>
+
 | **Canceled** |  |
 |--------------------------|--|
 | **Responsibility** | **Collaborators** |
-| To store all the entrant users whose invitation were canceled| Invited, Organizer, Entrant |
+| To store all the entrant users whose invitation were canceled | Invited, Organizer, Entrant |
+
 <br>
 
 | **EntrantSampler** |  |
