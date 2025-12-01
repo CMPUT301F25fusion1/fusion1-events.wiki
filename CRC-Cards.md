@@ -101,14 +101,18 @@
 | **Responsibility** | **Collaborators** |
 | To represent and link an event in a QR form that a entrant user can scan to view the event | Entrant, Organizer, Event |
 
+<br>
 
+| **ImageUri** |  |
+|---------------------|--|
+| **Responsibility** | **Collaborators** |
+| To provide visual representation for the event in the form of a poster | Event |
 <br>
 
 | **Images** |  |
 |---------------------|--|
 | **Responsibility** | **Collaborators** |
 | To store and manage all poster images associated with events | PosterImage |
-| To provide visual representation for the event in the form of a poster | Event |
 
 
 <br>
